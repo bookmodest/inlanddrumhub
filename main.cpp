@@ -39,16 +39,31 @@ void least_multiple() {
     (void)lcm;
 }
 
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
 extern "C" int lunar_crescent();
-extern void still_canyon();
-extern void bright_kite();
+extern "C" void serene_thicket();
+extern "C" void prime_ripple();
 
 int main() {
     count_spaces();
     sum_evens();
     greatest_divisor();
     least_multiple();
-    still_canyon();
-    bright_kite();
+    bit_flip();
+    sum_pair();
+    serene_thicket();
+    prime_ripple();
     return lunar_crescent();
 }
